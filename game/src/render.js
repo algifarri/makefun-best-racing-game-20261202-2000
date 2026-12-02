@@ -432,7 +432,7 @@ function drawTitle(context, race, input) {
     const stats = [
       ['SPEED', car.topSpeed / 665],
       ['ACCEL', car.accel / 510],
-      ['GRIP', car.grip / 6.4],
+      ['GRIP', car.grip / 8.5],
     ];
     stats.forEach(([label, value], j) => {
       const y = rect.y + 140 + j * 15;
